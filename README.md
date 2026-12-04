@@ -7,3 +7,6 @@ in the JSM service space connected to the service referenced in `.jira/config.ym
 (via the GitHub for Atlassian app). No webhooks or automation rules are needed.
 
 Pipeline: `build` (npm test) → `deploy-staging` → `deploy-production`.
+
+
+Deployment chain test 1 (2026-12-04T20:03 UTC).
